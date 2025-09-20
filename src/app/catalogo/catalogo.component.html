@@ -1,7 +1,15 @@
 <h1>Catálogo</h1>
+
+<div *ngIf="loading">Cargando productos...</div>
+<div *ngIf="!loading && productos.length === 0">No hay productos para mostrar.</div>
+
 <div *ngFor="let producto of productos" style="margin-bottom: 2.5rem;">
   <h2 style="font-weight:bold;">{{ producto.nombre }}</h2>
   <p>{{ producto.descripcion }}</p>
   <p style="font-weight:bold;">Precio: ${{ producto.precio }}</p>
-  <img [src]="producto.imagen" alt="{{ producto.nombre }}" style="max-width: 250px; display: block; margin-bottom: 1rem;">
+  <img [src]="producto.imagen" alt="{{ producto.nombre }}" (error)="onImgError($event)" style="max-width: 250px; display: block; margin-bottom: 1rem;">
+  <button (click)="agregar(producto)" style="padding: 0.5rem 1rem; cursor: pointer;">Agregar al carrito</button>
 </div>
+
+<hr />
+<app-carrito></app-carrito>

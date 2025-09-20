@@ -1,0 +1,37 @@
+<productos>
+  <producto>
+    <id>1</id>
+    <nombre>Airpods 4ta Gen</nombre>
+    <descripcion>Audífonos inalámbricos Airpods de 4ta generación</descripcion>
+    <precio>600</precio>
+  <imagen>airpods.png</imagen>
+  </producto>
+  <producto>
+    <id>2</id>
+    <nombre>Funda</nombre>
+    <descripcion>Funda de plástico redonda color rojo</descripcion>
+    <precio>180</precio>
+    <imagen>funda.png</imagen>
+  </producto>
+  <producto>
+    <id>3</id>
+    <nombre>Caja audifonos</nombre>
+    <descripcion>Caja para proteger audífonos</descripcion>
+    <precio>200</precio>
+    <imagen>caja.png</imagen>
+  </producto>
+  <producto>
+    <id>4</id>
+    <nombre>Cargador inalámbrico</nombre>
+    <descripcion>Cargador inalámbrico compatible con AirPods y smartphones</descripcion>
+    <precio>350</precio>
+    <imagen>cargador.png</imagen>
+  </producto>
+  <producto>
+    <id>5</id>
+    <nombre>Protector de pantalla</nombre>
+    <descripcion>Protector de pantalla templado para móviles</descripcion>
+    <precio>120</precio>
+    <imagen>protector.png</imagen>
+  </producto>
+</productos>
